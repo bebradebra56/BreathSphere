@@ -3,7 +3,7 @@ workflows:
     name: Android release workflow
     environment:
       android_signing:
-        - breath_sphere_store_keystore
+        - breathh_sphere_keystore
       vars:
         PACKAGE_NAME: "com.breaswl.spexerutil"
     scripts:
